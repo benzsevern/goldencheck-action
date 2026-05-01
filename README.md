@@ -1,3 +1,5 @@
+> **Moved.** This repo has moved into the [`benzsevern/goldenmatch`](https://github.com/benzsevern/goldenmatch) monorepo at `packages/actions/goldencheck/`. This repo is archived; new development happens in the monorepo.
+
 # GoldenCheck Action
 
 GitHub Action for [GoldenCheck](https://github.com/benzsevern/goldencheck) — data validation that discovers rules from your data.
